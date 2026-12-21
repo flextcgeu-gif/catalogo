@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo Pokémon TCG selado</title><meta name="claude:search" content="Catálogo de produtos Pokémon TCG selados em inglês, com preços e fotos por set. Lista de blisters, tins, booster bundles, decks e caixas à venda, agrupados por coleção.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Archivo+Black&display=swap">
+<style>
+/* VOICE everyday shop window: clear, friendly, no hype
+   IDEA a lit shop shelf of sealed product, boxes drawn to their real shapes
+   PICTURE shelf band with the stock's own silhouettes; then the catalogue itself
+   COLOUR white / near-black, card-back blue dominant, shelf wood support, WhatsApp green for the one action
+   TYPE Archivo 800 display + Archivo text
+   LAYOUT title + shelf band, sticky filter row, set sections in a card grid; sticky order bar at the bottom */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#15171c,#eef0f4);--mute:light-dark(#5b6170,#a3a9b6);--line:light-dark(#e3e5ea,#2a2e37);--card:light-dark(#f5f6f8,#181b21);--blue:light-dark(#1f3f95,#7d9cf0);--sky:light-dark(#dfe7fb,#16203a);--wood:light-dark(#b9834f,#6b4a2c);--wa:#1fa855;--warn:light-dark(#c4320a,#ff8a63)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+header{background:var(--sky)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end;padding-top:clamp(24px,4vw,48px)}
+h1{font-weight:800;font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance;color:var(--blue)}
+.lead{margin:10px 0 0;max-width:60ch;color:var(--ink)}
+.contact{text-align:right;font-size:15px;color:var(--mute)}
+.contact b{display:block;font-size:20px;color:var(--ink);white-space:nowrap}
+.brand{display:flex;align-items:center;gap:20px}.brand .logo{width:104px;height:104px;flex:none;border-radius:22px;box-shadow:0 4px 14px rgba(11,45,168,.25)}.bname{font-family:"Archivo Black",sans-serif;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:#0B2DA8;margin-bottom:4px}
+@media(max-width:600px){.brand{gap:14px}.brand .logo{width:72px;height:72px;border-radius:16px}}
+.lang{display:inline-flex;gap:4px;margin-bottom:10px}.lang button{font:inherit;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid #0B2DA8;background:transparent;color:#0B2DA8;cursor:pointer}.lang button[aria-pressed="true"]{background:#0B2DA8;color:#fff}.contact .lang{display:flex;justify-content:flex-end}@media(max-width:600px){.contact .lang{justify-content:flex-start}}
+.strip{margin:24px 0 28px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.strip .row{display:flex;gap:12px;width:max-content;animation:slide 60s linear infinite}
+.strip:hover .row{animation-play-state:paused}
+.strip img{height:150px;width:150px;object-fit:cover;border-radius:14px;display:block;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip .row{animation:none}}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:12px}
+#q{flex:1 1 220px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+#q:focus-visible,.chip:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;flex:1 1 100%}
+.chip{flex:none;font:inherit;font-size:14px;font-weight:600;padding:0 14px;min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+main{padding-bottom:120px}
+section{padding-top:28px}
+h2{font-size:22px;font-weight:800;margin:0 0 12px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+h2 i{width:14px;height:14px;border-radius:4px;display:inline-block;flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:12px;display:grid;grid-template-rows:auto 1fr auto;gap:8px;border:1px solid transparent}
+.card.on{border-color:var(--wa)}
+.art{height:120px;border-radius:10px;background:color-mix(in srgb,var(--c) 14%,var(--bg));display:grid;place-items:center}
+.art svg{width:100%;height:100%}
+.t{font-weight:700;line-height:1.25}
+.x{color:var(--mute);font-size:14px}
+.art{height:180px}.art.ph{background:#fff;overflow:hidden}@media(max-width:600px){.art{height:130px}}.art.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.pr{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st{font-size:13px;font-weight:600;color:var(--mute);white-space:nowrap}
+.st.low{color:var(--warn)}
+.add{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 14px;border-radius:10px;border:0;background:var(--blue);color:var(--bg);cursor:pointer}
+.stp{display:flex;align-items:center;gap:4px}
+.stp button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:18px;cursor:pointer}
+.stp span{min-width:2ch;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.empty{padding:48px 0;color:var(--mute);text-align:center}
+.order{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ink);color:var(--bg);transform:translateY(110%);transition:transform .25s}
+.order.show{transform:none}
+.order .wrap{display:flex;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.order p{margin:0;flex:1 1 200px;font-size:15px}
+.order a{background:var(--wa);color:#fff;text-decoration:none;font-weight:800;padding:0 18px;min-height:46px;display:inline-flex;align-items:center;border-radius:12px}
+.order button{font:inherit;font-size:14px;background:none;border:1px solid color-mix(in srgb,var(--bg) 40%,transparent);color:var(--bg);min-height:44px;padding:0 14px;border-radius:10px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:15px}
+footer p{margin:0 0 6px;max-width:70ch}
+@media(max-width:600px){.top{grid-template-columns:1fr}.contact{text-align:left}.strip img{height:100px;width:100px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.art{height:96px}.card{padding:10px}.add{width:100%}}
+@media(prefers-reduced-motion:reduce){.order{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="brand"><svg class="logo" viewBox="140 140 800 800" role="img" aria-label="Flex TCG"><rect x="140" y="140" width="800" height="800" rx="160" fill="#0B2DA8"/><g fill="#FFCC00"><polygon points="540.0,150.0 549.4,177.1 578.0,177.6 555.2,194.9 563.5,222.4 540.0,206.0 516.5,222.4 524.8,194.9 502.0,177.6 530.6,177.1"/><polygon points="715.0,196.9 724.4,223.9 753.0,224.5 730.2,241.8 738.5,269.3 715.0,252.9 691.5,269.3 699.8,241.8 677.0,224.5 705.6,223.9"/><polygon points="843.1,325.0 852.5,352.1 881.2,352.6 858.3,369.9 866.6,397.4 843.1,381.0 819.6,397.4 827.9,369.9 805.1,352.6 833.7,352.1"/><polygon points="890.0,500.0 899.4,527.1 928.0,527.6 905.2,544.9 913.5,572.4 890.0,556.0 866.5,572.4 874.8,544.9 852.0,527.6 880.6,527.1"/><polygon points="843.1,675.0 852.5,702.1 881.2,702.6 858.3,719.9 866.6,747.4 843.1,731.0 819.6,747.4 827.9,719.9 805.1,702.6 833.7,702.1"/><polygon points="715.0,803.1 724.4,830.2 753.0,830.7 730.2,848.1 738.5,875.5 715.0,859.1 691.5,875.5 699.8,848.1 677.0,830.7 705.6,830.2"/><polygon points="540.0,850.0 549.4,877.1 578.0,877.6 555.2,894.9 563.5,922.4 540.0,906.0 516.5,922.4 524.8,894.9 502.0,877.6 530.6,877.1"/><polygon points="365.0,803.1 374.4,830.2 403.0,830.7 380.2,848.1 388.5,875.5 365.0,859.1 341.5,875.5 349.8,848.1 327.0,830.7 355.6,830.2"/><polygon points="236.9,675.0 246.3,702.1 274.9,702.6 252.1,719.9 260.4,747.4 236.9,731.0 213.4,747.4 221.7,719.9 198.8,702.6 227.5,702.1"/><polygon points="190.0,500.0 199.4,527.1 228.0,527.6 205.2,544.9 213.5,572.4 190.0,556.0 166.5,572.4 174.8,544.9 152.0,527.6 180.6,527.1"/><polygon points="236.9,325.0 246.3,352.1 274.9,352.6 252.1,369.9 260.4,397.4 236.9,381.0 213.4,397.4 221.7,369.9 198.8,352.6 227.5,352.1"/><polygon points="365.0,196.9 374.4,223.9 403.0,224.5 380.2,241.8 388.5,269.3 365.0,252.9 341.5,269.3 349.8,241.8 327.0,224.5 355.6,223.9"/></g><g transform="rotate(10 540 545)"><rect x="433" y="355" width="270" height="380" rx="22" fill="#1A3CC0" stroke="#FFCC00" stroke-width="8" opacity="0.75"/></g><g transform="rotate(-6 540 545)"><rect x="405" y="355" width="270" height="380" rx="22" fill="#2448D6" stroke="#FFCC00" stroke-width="10"/><rect x="423" y="373" width="234" height="344" rx="12" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="3"/></g><text x="540" y="575" text-anchor="middle" font-family="'Archivo Black',sans-serif" font-size="168" letter-spacing="4" fill="#fff" stroke="#0B2DA8" stroke-width="10" paint-order="stroke">FLEX</text><text x="540" y="672" text-anchor="middle" font-family="'Archivo Black',sans-serif" font-size="58" letter-spacing="20" fill="#FF0000">TCG</text></svg><div><div class="bname">Flex TCG</div><h1 data-i18n="h1"></h1></div></div>
+        <p class="lead" data-i18n="lead"></p>
+      </div>
+      <div class="contact"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="pt">PT</button></div>WhatsApp<b>+351 923 342 949</b><span data-i18n="stock"></span> <span>21/12/2026</span></div>
+    </div>
+    <div class="strip" aria-hidden="true"><div class="row" id="strip"></div></div>
+  </div>
+</header>
+<div class="bar">
+  <div class="wrap ctl">
+    <input id="q" type="search" data-i18n-ph="search">
+    <div class="chips" id="chips" role="group" aria-label="Tipo de produto"></div>
+  </div>
+</div>
+<main class="wrap" id="list"></main>
+<footer class="wrap">
+  <p data-i18n="f1"></p>
+  <p data-i18n="f2"></p>
+  <p data-i18n="f3"></p>
+</footer>
+<div class="order" id="order" role="region" aria-label="Pedido">
+  <div class="wrap">
+    <p id="osum"></p>
+    <button type="button" id="clear" data-i18n="clear"></button>
+    <a id="send" href="#" target="_blank" rel="noopener" data-i18n="send"></a>
+  </div>
+</div>
+<script>
+{
+const ITEMS = [{"s": "Crimson Invasion", "t": "Booster Box", "x": "", "q": 5, "p": 750.0}, {"s": "Battle Decks", "t": "Deck", "x": "Palkia VSTAR", "q": 3, "p": 18.99}, {"s": "Mega Evolution", "t": "Mini Portfolio", "x": "", "q": 12, "p": 12.0, "i": "img/meg-mini-portfolio.jpg"}, {"s": "Battle Decks", "t": "Deck", "x": "Mega Diancie ex", "q": 7, "p": 29.99}, {"s": "Phantasmal Flames", "t": "Mini Portfolio", "x": "", "q": 9, "p": 11.99, "i": "img/pfl-mini-portfolio.jpg"}, {"s": "Tins", "t": "Mega Moonlit Tin", "x": "Mega Clefable ex", "q": 21, "p": 32.5}, {"s": "Tins", "t": "Mega Moonlit Tin", "x": "Mega Gengar ex", "q": 17, "p": 35.99}, {"s": "Pitch Black", "t": "Mini Portfolio", "x": "2026", "q": 10, "p": 9.0, "i": "img/pbl-mini-portfolio-2026.jpg"}, {"s": "Lumiose City", "t": "Mini Tin", "x": "Emboar", "q": 12, "p": 15.0}, {"s": "Lumiose City", "t": "Mini Tin", "x": "Feraligatr", "q": 11, "p": 15.0}, {"s": "Lumiose City", "t": "Mini Tin", "x": "Gallade", "q": 12, "p": 15.0}, {"s": "Lumiose City", "t": "Mini Tin", "x": "Meganium", "q": 11, "p": 15.0}, {"s": "Lumiose City", "t": "Mini Tin", "x": "Salamence", "q": 12, "p": 15.0}, {"s": "Perfect Order", "t": "3-Pack Blister", "x": "Chikorita", "q": 34, "p": 19.0, "i": "img/por-chikorita.jpg"}, {"s": "Perfect Order", "t": "Booster Bundle", "x": "", "q": 10, "p": 45.0}, {"s": "Perfect Order", "t": "Premium Checklane Blister", "x": "Cinderace", "q": 18, "p": 9.99}, {"s": "Perfect Order", "t": "Premium Checklane Blister", "x": "Meganium", "q": 18, "p": 9.99}, {"s": "Perfect Order", "t": "1-Pack Blister", "x": "Makuhita", "q": 36, "p": 9.5, "i": "img/por-makuhita.jpg"}, {"s": "Perfect Order", "t": "Booster", "x": "", "q": 36, "p": 5.79}, {"s": "Chaos Rising", "t": "3-Pack Blister", "x": "Charmeleon", "q": 32, "p": 20.0, "i": "img/cri-charmeleon.jpg"}, {"s": "Chaos Rising", "t": "Booster Bundle", "x": "", "q": 3, "p": 40.0}, {"s": "Chaos Rising", "t": "1-Pack Blister", "x": "Toxel", "q": 4, "p": 11.0, "i": "img/cri-toxel.jpg"}, {"s": "Battle Decks", "t": "Deck", "x": "Mega Lucario ex League Battle Deck", "q": 6, "p": 31.99, "i": "img/lucario-deck.jpg"}, {"s": "Pitch Black", "t": "1-Pack Blister", "x": "Slowpoke", "q": 6, "p": 10.99, "i": "img/pbl-slowpoke.jpg"}, {"s": "Pitch Black", "t": "3-Pack Blister", "x": "Binacle", "q": 2, "p": 22.0}, {"s": "Pitch Black", "t": "Premium Checklane Blister", "x": "Luxray", "q": 2, "p": 10.0, "i": "img/pbl-luxray.jpg"}, {"s": "Outros", "t": "2-Pack Blister", "x": "Zarude", "q": 12, "p": 16.25, "i": "img/zarude.jpg"}, {"s": "30th Celebration", "t": "2-Pack Blister", "x": "Eevee", "q": 5, "p": 22.5, "i": "img/30th-eevee.jpg"}, {"s": "30th Celebration", "t": "Poster Collection", "x": "", "q": 6, "p": 32.5, "i": "img/30th-poster.jpg"}, {"s": "30th Celebration", "t": "Tech Sticker Collection", "x": "Exeggutor", "q": 32, "p": 25.0}, {"s": "Tins", "t": "Mega Forces Tin", "x": "Mega Darkrai ex", "q": 4, "p": 29.5}, {"s": "Tins", "t": "Mega Forces Tin", "x": "Mega Dragonite ex", "q": 4, "p": 29.5}, {"s": "Tins", "t": "Mega Forces Tin", "x": "Mega Zeraora ex", "q": 4, "p": 29.5}, {"s": "Delta Reign", "t": "3-Pack Blister", "x": "Seel", "q": 18, "p": 20.0, "i": "img/dlr-seel.jpg"}, {"s": "Delta Reign", "t": "1-Pack Blister", "x": "Spritzee", "q": 12, "p": 9.0, "i": "img/dlr-spritzee.jpg"}, {"s": "Delta Reign", "t": "Booster Bundle", "x": "", "q": 3, "p": 37.99, "i": "img/dlr-bundle.jpg"}, {"s": "Delta Reign", "t": "Premium Checklane Blister", "x": "Ampharos", "q": 6, "p": 10.0, "i": "img/dlr-ampharos.jpg"}, {"s": "Delta Reign", "t": "Premium Checklane Blister", "x": "Delphox", "q": 6, "p": 10.0, "i": "img/dlr-delphox.jpg"}, {"s": "Delta Reign", "t": "Sleeved Booster", "x": "", "q": 48, "p": 6.0, "i": "img/dlr-sleeved.jpg"}, {"s": "Acessórios", "t": "Binder", "x": "Jet Black 12-Pocket", "q": 11, "p": 20.0, "i": "img/binder-12.jpg"}, {"s": "Temporal Forces", "t": "Premium Checklane Blister", "x": "Togekiss", "q": 26, "p": 9.5, "i": "img/tef-togekiss.jpg"}, {"s": "Temporal Forces", "t": "Premium Checklane Blister", "x": "Baxcalibur", "q": 15, "p": 9.5, "i": "img/tef-baxcalibur.jpg"}, {"s": "Journey Together", "t": "1-Pack Blister", "x": "Yanma", "q": 1, "p": 11.99, "i": "img/jtg-yanma.jpg"}, {"s": "Journey Together", "t": "Premium Checklane Blister", "x": "Klinklang", "q": 4, "p": 9.99}, {"s": "Tins", "t": "Mega Charizard Tin", "x": "Mega Charizard Y ex", "q": 6, "p": 42.5, "i": "img/tin-charizard-y.jpg"}, {"s": "Tins", "t": "Mega Charizard Tin", "x": "Mega Charizard X ex", "q": 4, "p": 42.5}, {"s": "Ascended Heroes", "t": "Tech Sticker Collection", "x": "Gastly", "q": 5, "p": 45.0}, {"s": "Ascended Heroes", "t": "Tech Sticker Collection", "x": "Charmander", "q": 3, "p": 45.0}, {"s": "30th Celebration", "t": "Binder Collection", "x": "", "q": 3, "p": 65.0, "i": "img/30th-binder.jpg"}, {"s": "Pitch Black", "t": "Booster", "x": "", "q": 38, "p": 5.5}, {"s": "Chaos Rising", "t": "Booster", "x": "", "q": 28, "p": 5.5}];
+const PHONE = "351923342949";
+const ORDER = ["Delta Reign", "30th Celebration", "Pitch Black", "Chaos Rising", "Perfect Order", "Ascended Heroes", "Phantasmal Flames", "Mega Evolution", "Lumiose City", "Journey Together", "Temporal Forces", "Tins", "Battle Decks", "Outros", "Crimson Invasion", "Acessórios"];
+const TXT = {
+ pt:{h1:"Pokémon TCG selado, em inglês",lead:"Produto selado de fábrica, com fatura. Escolhe o que te interessa e envia o pedido por WhatsApp: confirmamos a disponibilidade e o envio.",stock:"Stock de",search:"Procurar coleção ou produto (ex.: Prismatic, ETB)",f1:"Todos os produtos são selados e em inglês. Cada venda tem fatura.",f2:"Preços com IVA incluído, sem portes. Acompanham o mercado e podem mudar. Pedidos e dúvidas: WhatsApp +351 923 342 949.",f3:"Pokémon e os nomes das coleções são marcas dos respetivos titulares. Loja independente, sem ligação oficial.",clear:"Limpar",send:"Enviar pedido por WhatsApp",all:"Todos",blisters:"Blisters e boosters",colls:"Coleções",acc:"Acessórios",add:"Adicionar",ask:"Preço sob consulta",eng:"Inglês",low:"Últimas unidades",ok:"Disponível",soon:"Os ETBs vão aparecer aqui em breve.",empty:'Nada encontrado. Experimenta outro nome ou escolhe "Todos".',one:"produto no pedido",many:"produtos no pedido",msg:"Olá! Gostava de encomendar:",less:"Menos",more:"Mais",Outros:"Outros","Acessórios":"Acessórios",loc:"pt-PT"},
+ en:{h1:"Sealed English Pokémon TCG",lead:"Factory-sealed product with an invoice. Pick what you want and send the order by WhatsApp: we confirm availability and shipping.",stock:"Stock as of",search:"Search set or product (e.g. Prismatic, ETB)",f1:"All products are sealed and in English. Every sale comes with an invoice.",f2:"Prices include VAT, shipping not included. They follow the market and may change. Orders and questions: WhatsApp +351 923 342 949.",f3:"Pokémon and set names are trademarks of their respective owners. Independent shop, not officially affiliated.",clear:"Clear",send:"Send order on WhatsApp",all:"All",blisters:"Blisters & boosters",colls:"Collections",acc:"Accessories",add:"Add",ask:"Price on request",eng:"English",low:"Last units",ok:"In stock",soon:"ETBs coming here soon.",empty:'Nothing found. Try another name or choose "All".',one:"item in your order",many:"items in your order",msg:"Hi! I'd like to order:",less:"Less",more:"More",Outros:"Other","Acessórios":"Accessories",loc:"en-IE"}};
+let LANG = (()=>{try{const s=localStorage.getItem("lang"); if(s) return s;}catch(e){} return /^pt/i.test(navigator.language||"")?"pt":"en";})();
+const L = k => TXT[LANG][k] ?? TXT.pt[k] ?? k;
+const setName = s => TXT[LANG][s] ?? s;
+function applyLang(){
+  document.documentElement.lang=LANG;
+  document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=L(e.dataset.i18n));
+  document.querySelectorAll("[data-i18n-ph]").forEach(e=>{e.placeholder=L(e.dataset.i18nPh); e.setAttribute("aria-label",L(e.dataset.i18nPh));});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===LANG));
+}
+const COL = {"Delta Reign": "#2e8b8b", "30th Celebration": "#c9a227", "Pitch Black": "#3b3550", "Chaos Rising": "#c2452d", "Perfect Order": "#3a6fd8", "Phantasmal Flames": "#7b4bc4", "Mega Evolution": "#d0612a", "Mega Moonlit": "#5b4fa8", "Lumiose City": "#1d8fb3", "First Partner Collection": "#4a9a46", "Promo": "#3f8f5a", "Prismatic Evolutions": "#b24fb0", "Stellar Crown": "#2f7fc1", "Shrouded Fable": "#6a3d7a", "Twilight Masquerade": "#7a5aa6", "Temporal Forces": "#1c8f7a", "Paradox Rift": "#a83a6b", "Scarlet & Violet 151": "#d23b3b", "Obsidian Flames": "#d86a1f", "Paldea Evolved": "#3e9a54", "Scarlet & Violet": "#c43c4e", "Battle Decks": "#4466aa", "Crimson Invasion": "#b8282f", "Acessórios": "#555b66", "Ascended Heroes": "#b8442f", "Journey Together": "#2b7bb9", "Tins": "#8a6d3b", "Outros": "#5d6d7e"};
+const GROUPS = [["all",null],["Booster Box",t=>/Booster Box/.test(t)],["Elite Trainer Box",t=>/Elite Trainer Box/.test(t),1],["Bundles",t=>t==="Booster Bundle"],["Blisters",t=>/Blister/.test(t)],["Boosters",t=>/Sleeved|^Booster$/.test(t)],["Tins",t=>/Tin/.test(t)],["colls",t=>/Collection|Portfolio/.test(t)],["Decks",t=>t==="Deck"],["acc",t=>t==="Binder"]];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ITEMS.forEach((it,i)=>{it.id="p"+i;it.c=COL[it.s]||"#556";});
+const name = it => it.t + (it.x ? " – " + it.x : "");
+const label = it => (["Acessórios","Battle Decks","Promo","Tins","Outros"].includes(it.s) ? "" : it.s + " ") + name(it);
+const rank = s => {const k = ORDER.indexOf(s); return k < 0 ? 999 : k;};
+const eur = n => new Intl.NumberFormat(L("loc"),{style:"currency",currency:"EUR"}).format(n);
+const cart = new Map();
+let group = 0, query = "";
+
+/* desenhos: formas reais de cada tipo de produto, na cor da coleção */
+function box(t,c){
+  const d=`fill="${c}"`, sh=`fill="#000" opacity=".22"`, li=`fill="#fff" opacity=".28"`, w=`fill="#fff" opacity=".85"`;
+  const base = (x,y,W,H) => `<ellipse cx="${x+W/2}" cy="${y+H+3}" rx="${W*.55}" ry="5" fill="#000" opacity=".12"/>`;
+  if (/Booster Box/.test(t)) { const W=/Half/.test(t)?60:86, H=/Half/.test(t)?44:50, x=(120-W)/2, y=84-H;
+    return base(x,y,W,H)+`<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="3" ${d}/><rect x="${x}" y="${y}" width="${W}" height="12" rx="3" ${li}/><rect x="${x+W-14}" y="${y}" width="14" height="${H}" ${sh}/><rect x="${x+10}" y="${y+20}" width="${W*.45}" height="6" rx="3" ${w}/>`; }
+  if (t==="Elite Trainer Box") return base(34,14,52,70)+`<rect x="34" y="14" width="52" height="70" rx="3" ${d}/><rect x="34" y="14" width="52" height="22" rx="3" ${li}/><rect x="74" y="14" width="12" height="70" ${sh}/><circle cx="54" cy="56" r="11" ${w}/>`;
+  if (t==="Booster Bundle") return base(38,40,44,44)+`<rect x="38" y="40" width="44" height="44" rx="3" ${d}/><rect x="72" y="40" width="10" height="44" ${sh}/><rect x="44" y="47" width="22" height="30" rx="2" ${w}/>`;
+  if (/Blister/.test(t)) { const n = /3-Pack/.test(t)?3:/2-Pack/.test(t)?2:1, W=/Premium/.test(t)?62:54, x=(120-W)/2;
+    let packs=""; for(let i=0;i<Math.min(n,2);i++) packs+=`<rect x="${x+8+i*6}" y="${32+i*4}" width="${W-26}" height="38" rx="2" ${d}/>`;
+    return base(x,14,W,72)+`<rect x="${x}" y="14" width="${W}" height="72" rx="4" fill="var(--bg)" stroke="${c}" stroke-width="2"/><circle cx="60" cy="22" r="3.5" fill="${c}"/>${packs}<rect x="${x+W-18}" y="36" width="12" height="16" rx="2" ${d} opacity=".6"/>`; }
+  if (t==="Sleeved Booster") return base(44,18,32,66)+`<path d="M44 22h32v58H44z" ${d}/><path d="M44 18l4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4v4H44z" ${d}/><path d="M44 80l4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4" ${d} stroke="${c}"/><rect x="50" y="34" width="20" height="26" rx="2" ${w}/><rect x="68" y="22" width="8" height="58" ${sh}/>`;
+  if (t==="Mini Tin") return base(42,48,36,36)+`<rect x="42" y="48" width="36" height="36" rx="6" ${d}/><rect x="42" y="48" width="36" height="10" rx="4" ${li}/><circle cx="60" cy="70" r="7" ${w}/>`;
+  if (/ Tin$|^Tin$/.test(t)) return base(32,30,56,54)+`<rect x="32" y="36" width="56" height="48" rx="6" ${d}/><ellipse cx="60" cy="36" rx="28" ry="8" ${d}/><ellipse cx="60" cy="36" rx="28" ry="8" ${li}/><rect x="74" y="38" width="14" height="44" ${sh}/><circle cx="56" cy="62" r="11" ${w}/>`;
+  if (t==="Deck") return base(40,30,40,54)+`<rect x="40" y="30" width="40" height="54" rx="3" ${d}/><rect x="40" y="30" width="40" height="14" rx="3" ${li}/><rect x="70" y="30" width="10" height="54" ${sh}/><rect x="46" y="52" width="20" height="20" rx="2" ${w}/>`;
+  if (/Collection/.test(t)) return base(22,30,76,54)+`<rect x="22" y="30" width="76" height="54" rx="3" ${d}/><rect x="30" y="38" width="38" height="38" rx="3" ${w}/><rect x="72" y="40" width="20" height="30" rx="2" fill="#fff" opacity=".45"/><rect x="86" y="30" width="12" height="54" ${sh}/>`;
+  if (t==="Mini Portfolio") return base(40,26,40,58)+`<rect x="40" y="26" width="40" height="58" rx="3" ${d}/><rect x="40" y="26" width="6" height="58" ${sh}/><rect x="52" y="40" width="20" height="26" rx="2" ${w}/>`;
+  if (t==="Binder") return base(36,18,50,66)+`<rect x="36" y="18" width="50" height="66" rx="4" fill="#23262d"/><rect x="36" y="18" width="10" height="66" rx="3" fill="#000" opacity=".5"/><path d="M84 40v24" stroke="#fff" opacity=".4" stroke-width="3" stroke-linecap="round"/>`;
+  return base(36,30,48,54)+`<rect x="36" y="30" width="48" height="54" rx="3" ${d}/><rect x="72" y="30" width="12" height="54" ${sh}/>`;
+}
+const art = it => `<svg viewBox="0 0 120 96" role="img" aria-label="${esc(it.t)}">${box(it.t,it.c)}</svg>`;
+
+/* prateleira: uma amostra do stock, desenhada ao tamanho da faixa */
+function strip(){
+  const ph=ITEMS.filter(it=>it.i); const el=document.getElementById("strip");
+  if(!ph.length){el.parentNode.remove();return;}
+  const one=ph.map(it=>`<img src="${it.i}" alt="" loading="lazy">`).join("");
+  el.innerHTML=one+one;
+}
+strip();
+
+function chips(){
+  document.getElementById("chips").innerHTML = GROUPS.map(([g,f,always],i)=>(i===0||always||ITEMS.some(it=>f(it.t)))?`<button type="button" class="chip" data-g="${i}" aria-pressed="${i===group}">${L(g)}</button>`:"").join("");
+}
+function card(it){
+  const n = cart.get(it.id)||0, low = it.q<=3;
+  const ctl = n ? `<div class="stp"><button type="button" data-a="-" data-id="${it.id}" aria-label="${L("less")}">−</button><span>${n}</span><button type="button" data-a="+" data-id="${it.id}" aria-label="${L("more")}" ${n>=it.q?"disabled":""}>+</button></div>`
+                : `<button type="button" class="add" data-a="+" data-id="${it.id}">${L("add")}</button>`;
+  return `<article class="card${n?" on":""}" style="--c:${it.c}"><div class="art${it.i?" ph":""}">${it.i?`<img src="${it.i}" alt="${esc(label(it))}" loading="lazy">`:art(it)}</div>
+    <div><div class="t">${esc(name(it))}</div><div class="x">${esc(setName(it.s))} · ${L("eng")}</div></div>
+    <div class="pr">${it.p?eur(it.p):L("ask")}</div><div class="foot"><span class="st${low?" low":""}">${low?L("low"):L("ok")}</span>${ctl}</div></article>`;
+}
+function render(){
+  const f = GROUPS[group][1], q = query.trim().toLowerCase();
+  const vis = ITEMS.filter(it => (!f||f(it.t)) && (!q || (it.s+" "+it.t+" "+it.x).toLowerCase().includes(q)));
+  const sets = [...new Set(vis.map(i=>i.s))].sort((a,b)=>rank(a)-rank(b));
+  document.getElementById("list").innerHTML = sets.length ? sets.map(s=>`<section><h2><i style="background:${COL[s]||"#556"}"></i>${esc(setName(s))}</h2><div class="grid">${vis.filter(i=>i.s===s).map(card).join("")}</div></section>`).join("")
+    : `<p class="empty">${esc(GROUPS[group][2]&&!q?L("soon"):L("empty"))}</p>`;
+  updateOrder();
+}
+function updateOrder(){
+  const lines = [...cart].filter(([,n])=>n>0).map(([id,n])=>{const it=ITEMS.find(i=>i.id===id); return `${n} × ${label(it)}${it.p?` (${eur(it.p)})`:""}`;});
+  const total = [...cart.values()].reduce((a,b)=>a+b,0);
+  document.getElementById("order").classList.toggle("show", total>0);
+  document.getElementById("osum").textContent = total ? `${total} ${total===1?L("one"):L("many")}` : "";
+  const msg = L("msg")+"\n" + lines.map(l=>"• "+l).join("\n");
+  document.getElementById("send").href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+}
+document.getElementById("chips").addEventListener("click", e=>{const b=e.target.closest(".chip"); if(!b) return; group=+b.dataset.g; chips(); render();});
+document.getElementById("q").addEventListener("input", e=>{query=e.target.value; render();});
+document.getElementById("list").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-a]"); if(!b) return;
+  const it=ITEMS.find(i=>i.id===b.dataset.id), n=cart.get(it.id)||0;
+  cart.set(it.id, Math.max(0, Math.min(it.q, n + (b.dataset.a==="+"?1:-1))));
+  render();
+});
+document.getElementById("clear").addEventListener("click", ()=>{cart.clear(); render();});
+document.querySelector(".lang").addEventListener("click", e=>{const b=e.target.closest("button[data-l]"); if(!b) return; LANG=b.dataset.l; try{localStorage.setItem("lang",LANG);}catch(_){} applyLang(); chips(); render();});
+applyLang(); chips(); render();
+}
+</script>
+</body>
+</html>
