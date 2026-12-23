@@ -37,7 +37,8 @@ h1{font-weight:800;font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacin
 .bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:12px}
 #q{flex:1 1 220px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
-#q:focus-visible,.chip:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#set{flex:0 1 230px;font:inherit;font-size:16px;font-weight:600;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px;cursor:pointer}#set.on{border-color:var(--blue);color:var(--blue)}@media(max-width:600px){#q{flex:1 1 120px}#set{flex:0 0 190px;padding:0 6px}}
+#q:focus-visible,#set:focus-visible,.chip:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;flex:1 1 100%}
 .chip{flex:none;font:inherit;font-size:14px;font-weight:600;padding:0 14px;min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
@@ -102,6 +103,7 @@ footer p{margin:0 0 6px;max-width:70ch}
 <div class="bar">
   <div class="wrap ctl">
     <input id="q" type="search" data-i18n-ph="search">
+    <select id="set"></select>
     <div class="chips" id="chips" role="group" aria-label="Tipo de produto"></div>
   </div>
 </div>
@@ -127,8 +129,8 @@ const COMBOS = [];
 const PHONE = "351923342949";
 const ORDER = ["Delta Reign", "30th Celebration", "Pitch Black", "Chaos Rising", "Perfect Order", "Ascended Heroes", "Phantasmal Flames", "Mega Evolution", "Lumiose City", "Journey Together", "Temporal Forces", "Scarlet & Violet", "Tins", "Battle Decks", "Outros", "Crimson Invasion", "Acessórios"];
 const TXT = {
- pt:{h1:"Pokémon TCG selado, em inglês",lead:"Produto selado de fábrica, com fatura. Escolhe o que te interessa e envia o pedido por WhatsApp: confirmamos a disponibilidade e o envio.",stock:"Stock de",search:"Procurar coleção ou produto (ex.: Prismatic, ETB)",f0:"Preço riscado = o nosso preço mais baixo nos 30 dias antes do desconto. \"Abaixo do mercado\" = abaixo da média dos 5 anúncios mais baratos em inglês de vendedores da UE no Cardmarket, na data do stock.",combos:"Combos",csub:"Leva junto e paga menos do que em separado.",sep:"Em separado",save:"Poupas",fc:"\"Em separado\" = soma dos nossos preços atuais de cada produto do combo.",deals:"Promoções",mkt:"Abaixo do mercado",until:"até",before:"Antes",f1:"Todos os produtos são selados e em inglês. Cada venda tem fatura. Imagens oficiais dos produtos: pede-nos fotos reais por WhatsApp.",f2:"Preços com IVA incluído, sem portes. Acompanham o mercado e podem mudar. Pedidos e dúvidas: WhatsApp +351 923 342 949.",f3:"Pokémon e os nomes das coleções são marcas dos respetivos titulares. Loja independente, sem ligação oficial.",clear:"Limpar",send:"Enviar pedido por WhatsApp",all:"Todos",blisters:"Blisters e boosters",colls:"Coleções",acc:"Acessórios",add:"Adicionar",ask:"Preço sob consulta",eng:"Inglês",low:"Últimas unidades",ok:"Disponível",soon:"Os ETBs vão aparecer aqui em breve.",empty:'Nada encontrado. Experimenta outro nome ou escolhe "Todos".',one:"produto no pedido",many:"produtos no pedido",msg:"Olá! Gostava de encomendar:",less:"Menos",more:"Mais",Outros:"Outros","Acessórios":"Acessórios",loc:"pt-PT"},
- en:{h1:"Sealed English Pokémon TCG",lead:"Factory-sealed product with an invoice. Pick what you want and send the order by WhatsApp: we confirm availability and shipping.",stock:"Stock as of",search:"Search set or product (e.g. Prismatic, ETB)",f0:"Crossed-out price = our own lowest price in the 30 days before the discount. \"Below market\" = below the average of the 5 cheapest English listings from EU sellers on Cardmarket, on the stock date.",combos:"Combos",csub:"Buy them together and pay less than separately.",sep:"Bought separately",save:"Save",fc:"\"Bought separately\" = the sum of our current prices for each product in the combo.",deals:"Deals",mkt:"Below market",until:"until",before:"Before",f1:"All products are sealed and in English. Every sale comes with an invoice. Official product images: ask us on WhatsApp for photos of the actual item.",f2:"Prices include VAT, shipping not included. They follow the market and may change. Orders and questions: WhatsApp +351 923 342 949.",f3:"Pokémon and set names are trademarks of their respective owners. Independent shop, not officially affiliated.",clear:"Clear",send:"Send order on WhatsApp",all:"All",blisters:"Blisters & boosters",colls:"Collections",acc:"Accessories",add:"Add",ask:"Price on request",eng:"English",low:"Last units",ok:"In stock",soon:"ETBs coming here soon.",empty:'Nothing found. Try another name or choose "All".',one:"item in your order",many:"items in your order",msg:"Hi! I'd like to order:",less:"Less",more:"More",Outros:"Other","Acessórios":"Accessories",loc:"en-IE"}};
+ pt:{h1:"Pokémon TCG selado, em inglês",lead:"Produto selado de fábrica, com fatura. Escolhe o que te interessa e envia o pedido por WhatsApp: confirmamos a disponibilidade e o envio.",stock:"Stock de",search:"Procurar coleção ou produto (ex.: Prismatic, ETB)",f0:"Preço riscado = o nosso preço mais baixo nos 30 dias antes do desconto. \"Abaixo do mercado\" = abaixo da média dos 5 anúncios mais baratos em inglês de vendedores da UE no Cardmarket, na data do stock.",combos:"Combos",csub:"Leva junto e paga menos do que em separado.",sep:"Em separado",save:"Poupas",fc:"\"Em separado\" = soma dos nossos preços atuais de cada produto do combo.",deals:"Promoções",mkt:"Abaixo do mercado",until:"até",before:"Antes",f1:"Todos os produtos são selados e em inglês. Cada venda tem fatura. Imagens oficiais dos produtos: pede-nos fotos reais por WhatsApp.",f2:"Preços com IVA incluído, sem portes. Acompanham o mercado e podem mudar. Pedidos e dúvidas: WhatsApp +351 923 342 949.",f3:"Pokémon e os nomes das coleções são marcas dos respetivos titulares. Loja independente, sem ligação oficial.",clear:"Limpar",send:"Enviar pedido por WhatsApp",all:"Todos",allsets:"Todas as coleções",setl:"Coleção",blisters:"Blisters e boosters",colls:"Coleções",acc:"Acessórios",add:"Adicionar",ask:"Preço sob consulta",eng:"Inglês",low:"Últimas unidades",ok:"Disponível",soon:"Os ETBs vão aparecer aqui em breve.",empty:'Nada encontrado. Experimenta outro nome ou escolhe "Todos".',one:"produto no pedido",many:"produtos no pedido",msg:"Olá! Gostava de encomendar:",less:"Menos",more:"Mais",Outros:"Outros","Acessórios":"Acessórios",loc:"pt-PT"},
+ en:{h1:"Sealed English Pokémon TCG",lead:"Factory-sealed product with an invoice. Pick what you want and send the order by WhatsApp: we confirm availability and shipping.",stock:"Stock as of",search:"Search set or product (e.g. Prismatic, ETB)",f0:"Crossed-out price = our own lowest price in the 30 days before the discount. \"Below market\" = below the average of the 5 cheapest English listings from EU sellers on Cardmarket, on the stock date.",combos:"Combos",csub:"Buy them together and pay less than separately.",sep:"Bought separately",save:"Save",fc:"\"Bought separately\" = the sum of our current prices for each product in the combo.",deals:"Deals",mkt:"Below market",until:"until",before:"Before",f1:"All products are sealed and in English. Every sale comes with an invoice. Official product images: ask us on WhatsApp for photos of the actual item.",f2:"Prices include VAT, shipping not included. They follow the market and may change. Orders and questions: WhatsApp +351 923 342 949.",f3:"Pokémon and set names are trademarks of their respective owners. Independent shop, not officially affiliated.",clear:"Clear",send:"Send order on WhatsApp",all:"All",allsets:"All sets",setl:"Set",blisters:"Blisters & boosters",colls:"Collections",acc:"Accessories",add:"Add",ask:"Price on request",eng:"English",low:"Last units",ok:"In stock",soon:"ETBs coming here soon.",empty:'Nothing found. Try another name or choose "All".',one:"item in your order",many:"items in your order",msg:"Hi! I'd like to order:",less:"Less",more:"More",Outros:"Other","Acessórios":"Accessories",loc:"en-IE"}};
 let LANG = (()=>{try{const s=localStorage.getItem("lang"); if(s) return s;}catch(e){} return /^pt/i.test(navigator.language||"")?"pt":"en";})();
 const L = k => TXT[LANG][k] ?? TXT.pt[k] ?? k;
 const setName = s => TXT[LANG][s] ?? s;
@@ -159,7 +161,7 @@ const rank = s => {const k = ORDER.indexOf(s); return k < 0 ? 999 : k;};
 const eur = n => new Intl.NumberFormat(L("loc"),{style:"currency",currency:"EUR"}).format(n);
 for(let k=LIVE.length-1;k>=0;k--) if(!worth(LIVE[k])) LIVE.splice(k,1);
 const cart = new Map();
-let group = 0, query = "";
+let group = 0, query = "", setSel = "";
 
 /* desenhos: formas reais de cada tipo de produto, na cor da coleção */
 function box(t,c){
@@ -195,6 +197,16 @@ strip();
 function chips(){
   document.getElementById("chips").innerHTML = GROUPS.map(([g,f,always],i)=>(i===0||always||(g==="combos"?LIVE.length:ITEMS.some(it=>f(it.t,it))))?`<button type="button" class="chip${g==="combos"?" gold":""}" data-g="${i}" aria-pressed="${i===group}">${L(g)}</button>`:"").join("");
 }
+/* coleções: só as que têm produtos no tipo escolhido; tins, decks e acessórios já têm botão próprio */
+const NOSET = ["Tins","Battle Decks","Outros","Acessórios"];
+function setsMenu(){
+  const f = GROUPS[group][1], el = document.getElementById("set");
+  const av = GROUPS[group][0]==="combos" ? LIVE.flatMap(c=>c.i.map(([k])=>ITEMS[k])) : ITEMS.filter(it=>!f||f(it.t,it));
+  const sets = [...new Set(av.map(i=>i.s))].filter(s=>!NOSET.includes(s)).sort((a,b)=>rank(a)-rank(b));
+  if(!sets.includes(setSel)) setSel="";
+  el.innerHTML = `<option value="">${L("allsets")}</option>`+sets.map(s=>`<option value="${esc(s)}">${esc(setName(s))}</option>`).join("");
+  el.value = setSel; el.classList.toggle("on",!!setSel); el.setAttribute("aria-label",L("setl"));
+}
 function card(it){
   const n = cart.get(it.id)||0, low = it.q<=3, sale = onSale(it), nt = note(it);
   const tag = sale ? `<span class="tag">−${pct(it)}%</span>` : it.m ? `<span class="tag mk">${L("mkt")}</span>` : "";
@@ -219,9 +231,10 @@ function comboCard(c){
 const box2 = it => art(it);
 function render(){
   const f = GROUPS[group][1], q = query.trim().toLowerCase();
-  const vis = ITEMS.filter(it => (!f||f(it.t,it)) && (!q || (it.s+" "+it.t+" "+it.x).toLowerCase().includes(q)));
+  setsMenu();
+  const vis = ITEMS.filter(it => (!f||f(it.t,it)) && (!setSel||it.s===setSel) && (!q || (it.s+" "+it.t+" "+it.x).toLowerCase().includes(q)));
   const words = c => (c.n+" "+c.i.map(([k])=>ITEMS[k].s+" "+ITEMS[k].t+" "+ITEMS[k].x).join(" ")).toLowerCase();
-  const cs = group===0||GROUPS[group][0]==="combos" ? LIVE.filter(c=>!q||words(c).includes(q)) : [];
+  const cs = group===0||GROUPS[group][0]==="combos" ? LIVE.filter(c=>(!q||words(c).includes(q)) && (!setSel||c.i.some(([k])=>ITEMS[k].s===setSel))) : [];
   const top = cs.length ? `<div class="combos"><h2>${L("combos")}</h2><p class="sub">${L("csub")}</p><div class="cgrid">${cs.map(comboCard).join("")}</div></div>` : "";
   const sets = [...new Set(vis.map(i=>i.s))].sort((a,b)=>rank(a)-rank(b));
   const flat = group!==0; // "Todos" = por coleção; um tipo escolhido = tudo lado a lado
@@ -239,6 +252,7 @@ function updateOrder(){
 }
 document.getElementById("chips").addEventListener("click", e=>{const b=e.target.closest(".chip"); if(!b) return; group=+b.dataset.g; chips(); render();});
 document.getElementById("q").addEventListener("input", e=>{query=e.target.value; render();});
+document.getElementById("set").addEventListener("change", e=>{setSel=e.target.value; render();});
 document.getElementById("list").addEventListener("click", e=>{
   const b=e.target.closest("button[data-a]"); if(!b) return;
   const it=findIt(b.dataset.id), n=cart.get(it.id)||0;
