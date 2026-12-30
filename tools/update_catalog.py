@@ -5,7 +5,8 @@
   update_catalog.py snapshot  after someone else replaces index.html: remember the stock it was built with
 
 The site can hold fewer units than the sheet (e.g. only what is listed on Cardmarket), so stock moves by the
-change since the last run: 2 fewer in the sheet = 2 fewer on the site.
+change since the last run: 2 fewer in the sheet = 2 fewer on the site. If "Qtd à venda" is lower than the
+stock, the site gets exactly that number.
 products.json: "rows" = names in the sheet, "items" = the site's variants fed by those rows,
 "price_row" = that variant's own price row, when variants cost different amounts.
 """
@@ -39,9 +40,12 @@ def feed():
         r += [""] * (20 - len(r))
         if r[0].strip():
             p = dict(stock=num(r[1]), price=num(r[2]), pct=num(r[3]), until=r[4].strip(), sale=num(r[5]), note=r[6].strip())
+            sell = num(r[7]) if r[7].strip() else None  # "Qtd à venda": blank = no limit
+            p["limit"] = sell is not None and sell < p["stock"]
+            if p["limit"]: p["stock"] = sell
             if "%" not in r[3] and 0 < p["pct"] < 1: p["pct"] *= 100
             old = prods.get(r[0].strip())
-            if old: old["stock"] += p["stock"]; old["price"] = old["price"] or p["price"]
+            if old: old["stock"] += p["stock"]; old["limit"] |= p["limit"]; old["price"] = old["price"] or p["price"]
             else: prods[r[0].strip()] = p
         if r[8].strip():
             parts = [(r[i].strip(), max(1, int(num(r[i + 1])))) for i in (9, 11, 13, 15) if r[i].strip()]
@@ -112,8 +116,10 @@ def main():
         if not any(i["q"] for i in its): spread(its, total)
         else:
             diff = total - int(sum(before.get(r, 0) for r in g["rows"]))
+            limited = any(prods[r]["limit"] for r in shown)
+            if limited: diff = total - sum(i["q"] for i in its)  # a limit he typed is the exact number for the site
             spread(its, diff)
-            if diff and len(its) > 1: notes.append(f"{', '.join(shown)}: {diff:+d} units, but the sheet doesn't say which variant. Check them on the site.")
+            if diff and len(its) > 1: notes.append(f"{', '.join(shown)}: {diff:+d} units, but the sheet doesn't say which variant. The site now has " + ", ".join(f"{i['q']} {i['x']}" for i in its) + ".")
             over = sum(i["q"] for i in its) - total
             if over > 0: spread(its, -over)
         ps = [prods[r]["price"] for r in shown if prods[r]["price"]]
