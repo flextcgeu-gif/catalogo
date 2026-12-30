@@ -1,0 +1,31 @@
+name: Update catalog
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [index.html]
+permissions: {contents: write, pages: write}
+concurrency: {group: catalog, cancel-in-progress: false}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Read the sheet and rebuild
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 tools/update_catalog.py update
+          elif [ -s tools/sheet_url.txt ]; then
+            python3 tools/update_catalog.py snapshot
+          fi
+      - name: Publish
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          git config user.name "Catalog button"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A index.html tools
+          git diff --cached --quiet && exit 0
+          git commit -qm "Catalog: ${{ github.event_name == 'workflow_dispatch' && 'updated from the sheet' || 'stock snapshot' }}"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

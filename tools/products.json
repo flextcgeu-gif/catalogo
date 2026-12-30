@@ -1,0 +1,1038 @@
+[
+ {
+  "rows": [
+   "DLR etb"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "Elite Trainer Box",
+    "x": "",
+    "p": 74.99,
+    "i": "img/etb-dlr.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "DLR hbb",
+   "DLR hbb_2"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "Half Booster Box",
+    "x": "",
+    "p": 109.99,
+    "i": "img/hbb-dlr.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "30th etb_2"
+  ],
+  "items": [
+   {
+    "s": "30th Celebration",
+    "t": "Elite Trainer Box",
+    "x": "",
+    "p": 109.99,
+    "i": "img/etb-30th.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "30th UPC umbreon"
+  ],
+  "items": [
+   {
+    "s": "30th Celebration",
+    "t": "Ultra-Premium Collection",
+    "x": "Umbreon",
+    "p": 360.0,
+    "i": "img/upc-30th-umbreon.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "30th mew figure collection"
+  ],
+  "items": [
+   {
+    "s": "30th Celebration",
+    "t": "Mew Figure Collection",
+    "x": "",
+    "p": 54.99,
+    "i": "img/col-30th-mew.jpg"
+   },
+   {
+    "s": "30th Celebration",
+    "t": "Mewtwo Figure Collection",
+    "x": "",
+    "p": 54.99,
+    "i": "img/col-30th-mewtwo.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "PBL etb"
+  ],
+  "items": [
+   {
+    "s": "Pitch Black",
+    "t": "Elite Trainer Box",
+    "x": "",
+    "p": 78.99,
+    "i": "img/etb-pbk.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "CRI bb"
+  ],
+  "items": [
+   {
+    "s": "Chaos Rising",
+    "t": "Booster Box",
+    "x": "",
+    "p": 199.99,
+    "i": "img/bb-cri.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "POR ETB"
+  ],
+  "items": [
+   {
+    "s": "Perfect Order",
+    "t": "Elite Trainer Box",
+    "x": "",
+    "p": 72.49,
+    "i": "img/etb-por.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "POR half bb"
+  ],
+  "items": [
+   {
+    "s": "Perfect Order",
+    "t": "Half Booster Box",
+    "x": "",
+    "p": 119.99,
+    "i": "img/hbb-por.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "palkia deck"
+  ],
+  "items": [
+   {
+    "s": "Battle Decks",
+    "t": "Deck",
+    "x": "Palkia VSTAR",
+    "p": 18.99,
+    "i": "img/deck-palkia.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "MEG enhanced bb"
+  ],
+  "items": [
+   {
+    "s": "Mega Evolution",
+    "t": "Enhanced Booster Box",
+    "x": "",
+    "p": 325.0,
+    "i": "img/ebb-meg.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "MEG mini portfolio_2"
+  ],
+  "items": [
+   {
+    "s": "Mega Evolution",
+    "t": "Mini Portfolio",
+    "x": "",
+    "p": 11.99,
+    "i": "img/mpf-meg.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Battle Deck Diancie_2",
+   "Battle Deck Diancie_3"
+  ],
+  "items": [
+   {
+    "s": "Battle Decks",
+    "t": "Deck",
+    "x": "Mega Diancie ex",
+    "p": 29.99,
+    "i": "img/deck-diancie.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "PFL mini portfolio_2"
+  ],
+  "items": [
+   {
+    "s": "Phantasmal Flames",
+    "t": "Mini Portfolio",
+    "x": "",
+    "p": 11.99,
+    "i": "img/mpf-pfl.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Phantasmal Flames Hydrapple PCB"
+  ],
+  "items": [
+   {
+    "s": "Phantasmal Flames",
+    "t": "Premium Checklane Blister",
+    "x": "Hydrapple",
+    "p": 11.99,
+    "i": "img/pcb-pfl-hydrapple.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "2026 mini portfolio blister"
+  ],
+  "items": [
+   {
+    "s": "Pitch Black",
+    "t": "Mini Portfolio",
+    "x": "2026",
+    "p": 8.99,
+    "i": "img/mpf-pbk-2026.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Lumiose mini tins",
+   "Lumiose mini tins_2"
+  ],
+  "items": [
+   {
+    "s": "Tins",
+    "t": "Lumiose City Mini Tin",
+    "x": "Emboar",
+    "p": 14.99,
+    "i": "img/mtin-emboar.jpg",
+    "k": [
+     [
+      "Perfect Order",
+      1
+     ],
+     [
+      "Chaos Rising",
+      1
+     ]
+    ]
+   },
+   {
+    "s": "Tins",
+    "t": "Lumiose City Mini Tin",
+    "x": "Feraligatr",
+    "p": 14.99,
+    "i": "img/mtin-feraligatr.jpg",
+    "k": [
+     [
+      "Perfect Order",
+      1
+     ],
+     [
+      "Chaos Rising",
+      1
+     ]
+    ]
+   },
+   {
+    "s": "Tins",
+    "t": "Lumiose City Mini Tin",
+    "x": "Gallade",
+    "p": 14.99,
+    "i": "img/mtin-gallade.jpg",
+    "k": [
+     [
+      "Perfect Order",
+      1
+     ],
+     [
+      "Chaos Rising",
+      1
+     ]
+    ]
+   },
+   {
+    "s": "Tins",
+    "t": "Lumiose City Mini Tin",
+    "x": "Meganium",
+    "p": 14.99,
+    "i": "img/mtin-meganium.jpg",
+    "k": [
+     [
+      "Perfect Order",
+      1
+     ],
+     [
+      "Chaos Rising",
+      1
+     ]
+    ]
+   },
+   {
+    "s": "Tins",
+    "t": "Lumiose City Mini Tin",
+    "x": "Salamence",
+    "p": 14.99,
+    "i": "img/mtin-salamence.jpg",
+    "k": [
+     [
+      "Perfect Order",
+      1
+     ],
+     [
+      "Chaos Rising",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "rows": [
+   "POR 3pack chikorita"
+  ],
+  "items": [
+   {
+    "s": "Perfect Order",
+    "t": "3-Pack Blister",
+    "x": "Chikorita",
+    "p": 18.99,
+    "i": "img/3pb-por-chikorita.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "POR bundle"
+  ],
+  "items": [
+   {
+    "s": "Perfect Order",
+    "t": "Booster Bundle",
+    "x": "",
+    "p": 44.99,
+    "i": "img/bun-por.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "POR PCB random"
+  ],
+  "items": [
+   {
+    "s": "Perfect Order",
+    "t": "Premium Checklane Blister",
+    "x": "Cinderace",
+    "p": 9.99,
+    "i": "img/pcb-por-cinderace.jpg"
+   },
+   {
+    "s": "Perfect Order",
+    "t": "Premium Checklane Blister",
+    "x": "Meganium",
+    "p": 9.99,
+    "i": "img/pcb-por-meganium.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "POR PCB makuhita"
+  ],
+  "items": [
+   {
+    "s": "Perfect Order",
+    "t": "1-Pack Blister",
+    "x": "Makuhita",
+    "p": 9.49,
+    "i": "img/1pb-por-makuhita.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "POR booster"
+  ],
+  "items": [
+   {
+    "s": "Perfect Order",
+    "t": "Booster",
+    "x": "",
+    "p": 5.49,
+    "i": "img/boo-por.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "CRI 3pack charmeleon",
+   "CRI 3pack charmeleon_2"
+  ],
+  "items": [
+   {
+    "s": "Chaos Rising",
+    "t": "3-Pack Blister",
+    "x": "Charmeleon",
+    "p": 19.99,
+    "i": "img/3pb-cri-charmeleon.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "CRI bundle"
+  ],
+  "items": [
+   {
+    "s": "Chaos Rising",
+    "t": "Booster Bundle",
+    "x": "",
+    "p": 39.99,
+    "i": "img/bun-cri.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "CRI toxel blister"
+  ],
+  "items": [
+   {
+    "s": "Chaos Rising",
+    "t": "1-Pack Blister",
+    "x": "Toxel",
+    "p": 10.99,
+    "i": "img/1pb-cri-toxel.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Mega Lucario ex battle deck"
+  ],
+  "items": [
+   {
+    "s": "Battle Decks",
+    "t": "Deck",
+    "x": "Mega Lucario ex League Battle Deck",
+    "p": 31.99,
+    "i": "img/deck-lucario.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "PBL 1pb slowpoke"
+  ],
+  "items": [
+   {
+    "s": "Pitch Black",
+    "t": "1-Pack Blister",
+    "x": "Slowpoke",
+    "p": 10.99,
+    "i": "img/1pb-pbk-slowpoke.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "PBL 3pb binacle"
+  ],
+  "items": [
+   {
+    "s": "Pitch Black",
+    "t": "3-Pack Blister",
+    "x": "Binacle",
+    "p": 21.99,
+    "i": "img/3pb-pbk-binacle.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "PBL PCB luxray"
+  ],
+  "items": [
+   {
+    "s": "Pitch Black",
+    "t": "Premium Checklane Blister",
+    "x": "Luxray",
+    "p": 9.99,
+    "i": "img/pcb-pbk-luxray.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Zarude 2 pack blister"
+  ],
+  "items": [
+   {
+    "s": "Outros",
+    "t": "2-Pack Blister",
+    "x": "Zarude",
+    "p": 16.25,
+    "i": "img/2pb-zarude.jpg",
+    "k": [
+     [
+      "Pitch Black",
+      1
+     ],
+     [
+      "Chaos Rising",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "rows": [
+   "30th eevee blister_2"
+  ],
+  "items": [
+   {
+    "s": "30th Celebration",
+    "t": "2-Pack Blister",
+    "x": "Eevee",
+    "p": 23.49,
+    "i": "img/2pb-30th-eevee.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "30th poster collection"
+  ],
+  "items": [
+   {
+    "s": "30th Celebration",
+    "t": "Poster Collection",
+    "x": "",
+    "p": 32.99,
+    "i": "img/col-30th-poster.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "30th exeggutor tech sticker",
+   "30th exeggutor tech sticker_2"
+  ],
+  "items": [
+   {
+    "s": "30th Celebration",
+    "t": "Tech Sticker Collection",
+    "x": "Alolan Exeggutor",
+    "p": 29.99,
+    "i": "img/tsc-30th-exeggutor.jpg"
+   },
+   {
+    "s": "30th Celebration",
+    "t": "Tech Sticker Collection",
+    "x": "Lucario",
+    "p": 29.99,
+    "i": "img/tsc-30th-lucario.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Mega Forces tin"
+  ],
+  "items": [
+   {
+    "s": "Tins",
+    "t": "Mega Forces Tin",
+    "x": "Mega Darkrai ex",
+    "p": 29.49,
+    "i": "img/tin-darkrai.jpg",
+    "k": [
+     [
+      "Pitch Black",
+      2
+     ],
+     [
+      "Chaos Rising",
+      2
+     ]
+    ]
+   },
+   {
+    "s": "Tins",
+    "t": "Mega Forces Tin",
+    "x": "Mega Dragonite ex",
+    "p": 29.49,
+    "i": "img/tin-dragonite.jpg",
+    "k": [
+     [
+      "Pitch Black",
+      2
+     ],
+     [
+      "Chaos Rising",
+      2
+     ]
+    ]
+   },
+   {
+    "s": "Tins",
+    "t": "Mega Forces Tin",
+    "x": "Mega Zeraora ex",
+    "p": 29.49,
+    "i": "img/tin-zeraora.jpg",
+    "k": [
+     [
+      "Pitch Black",
+      2
+     ],
+     [
+      "Chaos Rising",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "rows": [
+   "DLR 3pb seel",
+   "DLR 3pb seel_2"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "3-Pack Blister",
+    "x": "Seel",
+    "p": 19.99,
+    "i": "img/3pb-dlr-seel.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "DLR 1pb spritzee"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "1-Pack Blister",
+    "x": "Spritzee",
+    "p": 8.99,
+    "i": "img/1pb-dlr-spritzee.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "DLR bundle"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "Booster Bundle",
+    "x": "",
+    "p": 37.99,
+    "i": "img/bun-dlr.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "DLR PCB ampharos"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "Premium Checklane Blister",
+    "x": "Ampharos",
+    "p": 9.99,
+    "i": "img/pcb-dlr-ampharos.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "DLR PCB Delphox"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "Premium Checklane Blister",
+    "x": "Delphox",
+    "p": 9.99,
+    "i": "img/pcb-dlr-delphox.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "DLR sb",
+   "DLR sb_2"
+  ],
+  "items": [
+   {
+    "s": "Delta Reign",
+    "t": "Sleeved Booster",
+    "x": "",
+    "p": 5.99,
+    "i": "img/slb-dlr.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Jet black 12 pocket binder"
+  ],
+  "items": [
+   {
+    "s": "Acessórios",
+    "t": "Binder",
+    "x": "Jet Black 12-Pocket",
+    "p": 19.99,
+    "i": "img/acc-binder-12-jet-black.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "TEF Togekiss PCB"
+  ],
+  "items": [
+   {
+    "s": "Temporal Forces",
+    "t": "Premium Checklane Blister",
+    "x": "Togekiss",
+    "p": 9.49,
+    "i": "img/pcb-tef-togekiss.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "TEF Baxcalibur PCB"
+  ],
+  "items": [
+   {
+    "s": "Temporal Forces",
+    "t": "Premium Checklane Blister",
+    "x": "Baxcalibur",
+    "p": 9.49,
+    "i": "img/pcb-tef-baxcalibur.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "JTG yanma 1 pack blister"
+  ],
+  "items": [
+   {
+    "s": "Journey Together",
+    "t": "1-Pack Blister",
+    "x": "Yanma",
+    "p": 11.99,
+    "i": "img/1pb-jtg-yanma.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "JTG Klinglang PCB"
+  ],
+  "items": [
+   {
+    "s": "Journey Together",
+    "t": "Premium Checklane Blister",
+    "x": "Klinklang",
+    "p": 9.99,
+    "i": "img/pcb-jtg-klinklang.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Charizard Y ex tin"
+  ],
+  "items": [
+   {
+    "s": "Tins",
+    "t": "Mega Charizard Tin",
+    "x": "Mega Charizard Y ex",
+    "p": 42.49,
+    "i": "img/tin-charizard-y.jpg",
+    "k": [
+     [
+      "Phantasmal Flames",
+      2
+     ],
+     [
+      "Mega Evolution",
+      1
+     ],
+     [
+      "Journey Together",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Charizard X ex tin"
+  ],
+  "items": [
+   {
+    "s": "Tins",
+    "t": "Mega Charizard Tin",
+    "x": "Mega Charizard X ex",
+    "p": 42.49,
+    "i": "img/tin-charizard-x.jpg",
+    "k": [
+     [
+      "Phantasmal Flames",
+      2
+     ],
+     [
+      "Mega Evolution",
+      1
+     ],
+     [
+      "Journey Together",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "rows": [
+   "ASC gastly tech sticker"
+  ],
+  "items": [
+   {
+    "s": "Ascended Heroes",
+    "t": "Tech Sticker Collection",
+    "x": "Gastly",
+    "p": 44.99,
+    "i": "img/tsc-asc-gastly.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "ASC charmander tech sticker"
+  ],
+  "items": [
+   {
+    "s": "Ascended Heroes",
+    "t": "Tech Sticker Collection",
+    "x": "Charmander",
+    "p": 44.99,
+    "i": "img/tsc-asc-charmander.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "30th binder collection"
+  ],
+  "items": [
+   {
+    "s": "30th Celebration",
+    "t": "Binder Collection",
+    "x": "",
+    "p": 64.99,
+    "i": "img/col-30th-binder.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "PBL booster",
+   "PBL booster 2"
+  ],
+  "items": [
+   {
+    "s": "Pitch Black",
+    "t": "Booster",
+    "x": "",
+    "p": 5.49,
+    "i": "img/boo-pbk.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "CRI booster"
+  ],
+  "items": [
+   {
+    "s": "Chaos Rising",
+    "t": "Booster",
+    "x": "",
+    "p": 5.49,
+    "i": "img/boo-cri.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "SVI booster 2"
+  ],
+  "items": [
+   {
+    "s": "Scarlet & Violet",
+    "t": "Booster",
+    "x": "",
+    "p": 6.99,
+    "i": "img/boo-svi.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "SVI etb",
+   "SVI etb 2"
+  ],
+  "items": [
+   {
+    "s": "Scarlet & Violet",
+    "t": "Elite Trainer Box",
+    "x": "Koraidon",
+    "p": 149.99,
+    "i": "img/etb-svi-koraidon.jpg"
+   },
+   {
+    "s": "Scarlet & Violet",
+    "t": "Elite Trainer Box",
+    "x": "Miraidon",
+    "p": 149.99,
+    "i": "img/etb-svi-miraidon.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "TEF etb",
+   "TEF etb 3",
+   "TEF WW etb 2"
+  ],
+  "items": [
+   {
+    "s": "Temporal Forces",
+    "t": "Elite Trainer Box",
+    "x": "Walking Wake",
+    "p": 149.99,
+    "i": "img/etb-tef-walkingwake.jpg"
+   },
+   {
+    "s": "Temporal Forces",
+    "t": "Elite Trainer Box",
+    "x": "Iron Leaves",
+    "p": 149.99,
+    "i": "img/etb-tef-ironleaves.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "SFA etb",
+   "SFA ETB_2"
+  ],
+  "items": [
+   {
+    "s": "Shrouded Fable",
+    "t": "Elite Trainer Box",
+    "x": "",
+    "p": 99.99,
+    "i": "img/etb-sfa.jpg"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "Mega Clefable tin",
+   "Mega Gengar tin",
+   "Mega Moonlit tin"
+  ],
+  "items": [
+   {
+    "s": "Tins",
+    "t": "Mega Moonlit Tin",
+    "x": "Mega Clefable ex",
+    "p": 32.49,
+    "i": "img/tin-clefable.jpg",
+    "k": [
+     [
+      "Perfect Order",
+      2
+     ],
+     [
+      "Chaos Rising",
+      2
+     ]
+    ],
+    "price_row": "Mega Clefable tin"
+   },
+   {
+    "s": "Tins",
+    "t": "Mega Moonlit Tin",
+    "x": "Mega Gengar ex",
+    "p": 35.99,
+    "i": "img/tin-gengar.jpg",
+    "k": [
+     [
+      "Perfect Order",
+      2
+     ],
+     [
+      "Chaos Rising",
+      2
+     ]
+    ],
+    "price_row": "Mega Gengar tin"
+   }
+  ]
+ }
+]
